@@ -22,7 +22,7 @@ while maximo < minimo:
 
 chances = int(input("Qual é a quantidade de chances para acertar o número misterioso? "))
 
-while chances < 0:
+while chances < 1:
     print("Número deve ser maior que 0, tente novamente: ")
     chances = int(input("Qual é a quantidade de chances para acertar o número misterioso? "))
 
@@ -48,7 +48,7 @@ while tentativa != numero_secreto and chances > 0:
     print(f"Chances restantes: {chances}.")
 
 if tentativa == numero_secreto:
-    print("Acertou o número")
+    print(f"Acertou, o número misterioso era {numero_secreto}.")
 else:
     print(f"Chances excedidas, o número misterioso era {numero_secreto}.")
 
